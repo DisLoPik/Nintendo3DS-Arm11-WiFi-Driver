@@ -12,3 +12,6 @@ build/
 *.o
 *.elf
 *.map
+
+# Python
+__pycache__/
